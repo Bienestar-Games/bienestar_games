@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="death_border"
-run/main_scene="uid://bnpugrgd547nj"
+run/main_scene="res://scenes/ui/title_screen/title_screen.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://assets/ui/icons/icon.png"
 
