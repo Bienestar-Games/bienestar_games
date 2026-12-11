@@ -53,14 +53,13 @@ The path to the `.exe` must be absolute. If the export succeeds, the log ends wi
 
 ```
 builds/windows/
-├── death_border.exe   # engine runtime (~105 MB)
-└── death_border.pck   # game data
+└── death_border.exe   # engine runtime + embedded game data (~110 MB)
 ```
 
-**The two files must stay together in the same folder.** To share the build, zip the folder:
+The preset has **Embed PCK** enabled (`binary_format/embed_pck=true`), so the game data is packed inside the `.exe`. The single file can be moved or copied anywhere (for example, to the desktop) and still runs. To share the build, zip it:
 
 ```powershell
-Compress-Archive -Path builds\windows\* -DestinationPath builds\death_border_windows.zip -Force
+Compress-Archive -Path builds\windows\death_border.exe -DestinationPath builds\death_border_windows.zip -Force
 ```
 
 The build is portable: players unzip it and run `death_border.exe`. There is no installer.
